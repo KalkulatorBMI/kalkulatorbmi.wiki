@@ -1,6 +1,6 @@
 ## Przykładowy wygląd aplikacji
 
-### **Menu główne:**
+### **Menu główne (funkcje):**
 
 ![](http://i.imgur.com/kqNc8DD.png)
 
