@@ -1,4 +1,4 @@
-* **Adrian Jankowski** 
-* **Sylwester Kalinowski**
-* **Sylwia Rusinek**
-* **Mateusz Wielgosz**
+* **Adrian Jankowski** - programowanie funkcji i interfejsu
+* **Sylwester Kalinowski** - interfejs
+* **Sylwia Rusinek** - wiki, grafika
+* **Mateusz Wielgosz** - 
