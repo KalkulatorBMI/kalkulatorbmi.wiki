@@ -2,4 +2,4 @@
 
 * Menu kołowe zostało zachowane 
 * Lista aktywności została rozwinięta
-![](http://screenshot.sh/ouDs3uklpHHNQ)
+![](http://imgur.com/62EbW9Y)
