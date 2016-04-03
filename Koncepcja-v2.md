@@ -2,4 +2,5 @@
 
 * Menu kołowe zostało zachowane 
 * Lista aktywności została rozwinięta
-![](http://imgur.com/62EbW9Y)
+![](http://i.imgur.com/62EbW9Y.jpg?1) 
+* Opracowano podstawową bazę danych 
