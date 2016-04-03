@@ -3,7 +3,9 @@
 * Menu kołowe zostało zachowane. Utworzono system poruszania się po aplikacji.
 * Lista aktywności została rozwinięta
 * Opracowano podstawową bazę danych 
+
 ### **Aktualna lista funkcjonalności:**
+
 ![](http://i.imgur.com/jbF38OP.jpg)
 
 **Brakujące funkcjonalności:**
