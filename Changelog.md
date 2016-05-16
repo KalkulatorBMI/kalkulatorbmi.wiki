@@ -13,12 +13,14 @@ Utworzenie strony projektu na _github.com_
 - Dodanie możliwości usuwania produktów z bazy danych oraz sprawdzanie czy dany produkt nie znajduje się już w bazie.
 - Wyświetlanie informacji o produkcie w dogodnej dla użytkownika formie.
 - Integracja z podstawowym menu.
+
 _Adrian Jankowski_
 
 **11.04.2016**
 
 - Stworzenie bazy danych będącej podstawą do przechowywania informacji o zjedzonych posiłkach (Na tym etapie - jeszcze pojedynczych produktów).
 - Stworzenie licznika pokazującego ilość "zjedzonych" (podczas aktualnego dnia) kalorii (Podstawa do narzędzia kontroli diety).
+
 _Adrian Jankowski_
 
 **16.05.2015**
@@ -28,4 +30,5 @@ _Adrian Jankowski_
 - Zmiana interfejsu szukania, dodawania i usuwania produktów. Od teraz dodawanie posiłków znajduje w aktywności odpowiedzialnej za wcześniej wspomniane rzeczy.
 - Wprowadzanie możliwości przeglądania wszystkich posiłków z danego dnia wraz z ich ilością.
 - Stworzenie prostego dziennika w którym można zapisywać uwagi z każdego dnia.
+
 _Adrian Jankowski_ 
