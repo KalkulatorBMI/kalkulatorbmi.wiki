@@ -23,7 +23,7 @@ _Adrian Jankowski_
 
 _Adrian Jankowski_
 
-**16.05.2015**
+**16.05.2016**
 
 - Stworzenie kalkulatora bmi, wraz z wyliczaniem zapotrzebowania kalorycznego przy określonym celu (redukcja itd.).
 - Wprowadzanie możliwości kontroli spożywanych kalorii (ilość białka, węglowodanów i tłuszczy).
@@ -32,3 +32,11 @@ _Adrian Jankowski_
 - Stworzenie prostego dziennika w którym można zapisywać uwagi z każdego dnia.
 
 _Adrian Jankowski_ 
+
+**21.05.2016**
+
+- Dodanie możliwości śledzenia swoich postępów poprzez cykliczne podawanie swojej wagi (zobrazowanie postępów za pomocą wykresu).
+- Wprowadzenie cyklicznych powiadomień umożliwiających podawanie wagi (mimo ustawienia odpowiedniego czasu powiadomienia nie działają tak jak powinny - czas między kolejnymi powiadomieniami nie jest taki jak zdefiniowany - wymaga naprawy).
+- Wprowadzenia kilkunastu podstawowych pozycji do bazy produktów.
+
+_Adrian Jankowski_
