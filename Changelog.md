@@ -14,14 +14,10 @@ Utworzenie strony projektu na _github.com_
 - Wyświetlanie informacji o produkcie w dogodnej dla użytkownika formie.
 - Integracja z podstawowym menu.
 
-_Adrian Jankowski_
-
 **11.04.2016**
 
 - Stworzenie bazy danych będącej podstawą do przechowywania informacji o zjedzonych posiłkach (Na tym etapie - jeszcze pojedynczych produktów).
 - Stworzenie licznika pokazującego ilość "zjedzonych" (podczas aktualnego dnia) kalorii (Podstawa do narzędzia kontroli diety).
-
-_Adrian Jankowski_
 
 **16.05.2016**
 
@@ -31,12 +27,16 @@ _Adrian Jankowski_
 - Wprowadzanie możliwości przeglądania wszystkich posiłków z danego dnia wraz z ich ilością.
 - Stworzenie prostego dziennika w którym można zapisywać uwagi z każdego dnia.
 
-_Adrian Jankowski_ 
-
 **21.05.2016**
 
 - Dodanie możliwości śledzenia swoich postępów poprzez cykliczne podawanie swojej wagi (zobrazowanie postępów za pomocą wykresu).
 - Wprowadzenie cyklicznych powiadomień umożliwiających podawanie wagi (mimo ustawienia odpowiedniego czasu powiadomienia nie działają tak jak powinny - czas między kolejnymi powiadomieniami nie jest taki jak zdefiniowany - wymaga naprawy).
 - Wprowadzenia kilkunastu podstawowych pozycji do bazy produktów.
 
-_Adrian Jankowski_
+**22.05.2015**
+
+- Naprawa cyklicznych powiadomień, wprowadzenie możliwości wyboru po jakim czasie ponownie pojawi się powiadomienie.
+- Dodanie aktywności ustawień w której znalazła się możliwość ustawienia powiadomień, oraz informacje o autorach aplikacji.
+- Stworzenie bazy danych zawierających kilka cytatów, implementacja losowego cytatu przy włączaniu aplikacji.
+- Stworzenie bazy danych zawierającej ćwiczenia, wraz z opisem i przykładowym zdjęciem.
+- Stworzenie aktywności przedstawiającej kilka ćwiczeń i wskazówek treningowych.
