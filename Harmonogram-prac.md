@@ -8,3 +8,5 @@
 * **[16.04.2016]** Wykonanie kompletnego interfejsu wraz z oprawą graficzną. Dalszy rozwój baz danych.
                    Wykonanie aktywności dziennika. Dodanie podstawowych funkcjonalności do aktywności statystyk oraz jedzenia. Dodanie aktywności kalkulatora BMI.
 
+* **[17.05.2016]** Wykonanie aplikacji spełniającej podstawowe założenia - kalkulator BMI, liczenie zapotrzebowania, notatnik, kontrola tego co i w jakich ilościach jemy.
+
