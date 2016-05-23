@@ -40,3 +40,10 @@ Utworzenie strony projektu na _github.com_
 - Stworzenie bazy danych zawierających kilka cytatów, implementacja losowego cytatu przy włączaniu aplikacji.
 - Stworzenie bazy danych zawierającej ćwiczenia, wraz z opisem i przykładowym zdjęciem.
 - Stworzenie aktywności przedstawiającej kilka ćwiczeń i wskazówek treningowych.
+
+**23.05.2016**
+
+- Dodanie informacji podczas planowania działania (jak definiować ektomorfika, endomorfika i mezomorfika oraz jak definiować małą, średnią i dużą aktywność).
+- Dodanie odpowiedniej informacji w kalkulatorze bmi gdy nasze BMI i zapotrzebowanie są już obliczone.
+- Uaktualnienie bazy produktów.
+- Poprawa czytelności kodu.
